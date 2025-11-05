@@ -5,7 +5,7 @@ from pygments import highlight
 from pygments.lexers import PythonLexer
 from pygments.formatters import ImageFormatter
 
-
+'''
 code ='''
 
 """
@@ -632,3 +632,4 @@ with open("code_1.png", "wb") as image_file:
     image_file.write(highlighted_code)
 
 print("代码已保存为 code_1.png")
+'''
